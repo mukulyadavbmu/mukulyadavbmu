@@ -8,7 +8,6 @@
   <img src="https://komarev.com/ghpvc/?username=mukulyadavbmu&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
   &nbsp;
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=mukulyadavbmu&theme=onestar&margin-w=15&margin-h=15&no-bg=true" alt="GitHub Trophies" />
   </a>
 </p>
 
@@ -32,32 +31,10 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
-  <a href="https://medium.com/@mukuly243" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E.svg?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
-  </a>
-  <a href="https://leetcode.com/u/mukulyadav02/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116.svg?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  &nbsp;
-  &nbsp;
   <a href="mailto:mukuly243@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
-
----
-# 📊 GitHub Stats:
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=mukulyadavbmu&theme=dark&hide_border=false&include_all_commits=true&count_private=true" width="49%" />
-  
-
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=mukulyadavbmu&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" width="40%" />
-</p>
-
 
 ---
 
